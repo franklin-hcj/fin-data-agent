@@ -1,0 +1,7 @@
+ticker,asset_class,date,daily_return,volatility_30d
+0050.TW,Equity ETF,2026-11-24,0.012,0.14
+0050.TW,Equity ETF,2026-11-25,-0.005,0.15
+GLD,Gold,2026-11-24,0.008,0.11
+GLD,Gold,2026-11-25,0.003,0.11
+NVDA,Tech Equity,2026-11-24,0.025,0.32
+NVDA,Tech Equity,2026-11-25,-0.018,0.34
